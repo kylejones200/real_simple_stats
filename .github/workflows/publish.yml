@@ -30,7 +30,7 @@ jobs:
           - { os: ubuntu-latest,   target: x86_64,  manylinux: auto }
           - { os: ubuntu-latest,   target: aarch64, manylinux: auto }
           - { os: macos-latest,    target: aarch64, manylinux: '' }
-          - { os: macos-13,        target: x86_64,  manylinux: '' }
+          - { os: macos-15-intel, target: x86_64,  manylinux: '' }
           - { os: windows-latest,  target: x64,     manylinux: '' }
     steps:
       - uses: actions/checkout@v4

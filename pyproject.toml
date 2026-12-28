@@ -38,6 +38,8 @@ dev = [
     "scipy>=1.7.0",
     "numpy>=1.20.0",
     "maturin>=1.9,<2.0",
+    # tests/test_plots.py and the explain tests import matplotlib
+    "matplotlib>=3.7",
     "pytest-cov",
     "black",
     "flake8",
